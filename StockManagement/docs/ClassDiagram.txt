@@ -1,0 +1,42 @@
+CLASS DIAGRAM – STOCK ENTITY MODELLING
+
+1. Item
+
+Attributes:
+
+- sku: String (private, final)
+
+Methods:
+
+- Item(sku: String)
+- getSku(): String
+
+2. StockMovement
+
+Attributes:
+
+- movementId: String (private, final)
+- item: Item (private, final)
+- direction: Direction (private, final)
+- quantity: int (private, final)
+- warehouse: String (private, final)
+
+Methods:
+
+- StockMovement(...)
+- getMovementId(): String
+- getItem(): Item
+- getDirection(): Direction
+- getQuantity(): int
+- getWarehouse(): String
+
+Enum:
+Direction:
+
+- IN
+- OUT
+
+Relationship:
+
+- One StockMovement contains one Item reference.
+- StockMovement uses the Direction enum.
